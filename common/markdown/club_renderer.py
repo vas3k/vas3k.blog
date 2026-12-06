@@ -59,7 +59,8 @@ class Vas3kRenderer(mistune.HTMLRenderer):
     def simple_image(self, src, alt="", title=None):
         title = title or alt
         image_tag = f'<img src="{mistune.escape(src)}" alt="{mistune.escape(title)}">'
-        caption = f"<figcaption>{title}</figcaption>" if title else ""
+        caption_text = mistune.escape(title) if self._escape else title
+        caption = f"<figcaption>{caption_text}</figcaption>" if title else ""
         return f'<figure>{image_tag}{caption}</figure>'
 
     def youtube(self, src, alt="", title=None):
