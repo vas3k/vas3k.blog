@@ -10,7 +10,14 @@ This is a translation brief, not a license to write a new post “in the style o
 
 **Profanity is explicitly welcome.** Fuck, shit, bullshit, fucking hell, and idiomatic stronger language are valid translation tools. Do not censor, asterisk, apologize for, or automatically soften Russian obscenity. There is no advertiser-friendly requirement and no fixed swear-word budget. Translate emotional force and intent, not just dictionary meaning. Equally, a quiet paragraph must remain quiet: indiscriminately adding swearing would be another kind of mistranslation.
 
-These priorities come directly from the author's brief on 2026-11-18. They take precedence over the weaker or freer choices found in some existing translations.
+### Author’s standing rules
+
+- Translate EN, ES and ZH directly from Russian. Use earlier editions to check names and callbacks. If they disagree with the Russian story, follow Russian.
+- Never add hints, glosses, parenthetical definitions, cultural footnotes or explanations of a joke. Keep explanations the author wrote. Leave an unfamiliar reference unfamiliar. Raise doubts privately.
+- Keep the same wild, affectionate energy in every language. Let the author swear, yell, take the piss out of himself and then say something tender without a wink. Let the Russian set the volume.
+- Keep real names and surnames. Use the person’s own spelling when known, otherwise transliterate consistently. Never translate a surname by meaning. Copy @handles exactly. Use them to tell people with the same first name apart.
+- Give each crew, boat, event and recurring bit one recognizable name per language. Carry it through headings, radio calls, dialogue, photos, alt text, previews and later posts. Preserve real changes of name and deliberate short forms in the source. Never vary a name just for variety.
+- On a partial update, read the surrounding paragraphs and the earlier setup. Change only the requested passages. Keep unrelated manual edits intact.
 
 ## Evidence and limits of this guide
 
@@ -23,7 +30,7 @@ Additional references:
 - The author's [А как делать блог?](https://vas3k.blog/notes/how_to_blog/) describes writing for a specific real person, making explanations understandable, reading aloud, short paragraphs and the importance of illustrations. Its bar-conversation description directly supports this brief.
 - [Мат в постах](https://vas3k.blog/365/2018-03-23/) treats swearing as an expressive instrument and distinguishes emotional stories from passages whose atmosphere needs restraint. Its historical observations about sharing technical articles are not a present-day requirement to sanitize them.
 - The classic [blockchain explainer](https://vas3k.blog/blog/blockchain/) and [machine-learning explainer](https://vas3k.blog/blog/machine_learning/) demonstrate the recognizable progression from everyday situations to technical concepts. Their English versions were also downloaded.
-- All published translations linked by the feed articles were downloaded: **nine English articles and one Spanish article**. With the two classics, the comparison corpus contains eleven English versions and one Spanish version. No Chinese or Hindi article pair was examined; guidance for those languages below is a proposed application of the brief, not an established house precedent.
+- All published translations linked by the feed articles were downloaded: **nine English articles and one Spanish article**. With the two classics, the comparison corpus contains eleven English versions and one Spanish version. The original RSS comparison included no Chinese or Hindi pairs. The Camp examples below also cover Chinese.
 - A [public Club discussion of writing a ChatGPT explainer](https://vas3k.club/link/18671/) explicitly points to Vastrik's blockchain explanation as a model for accessible concepts and analogies. This is evidence of how other writers describe the style, not authority to turn it into a caricature.
 
 The download set contains 46 article pages, their extracted text, two RSS files and manifests. The observations below distinguish **what the sources do** from **what future translations should do**. Existing versions may reflect edits or adaptations at different dates; a difference is not, by itself, proof of who introduced it or why.
@@ -75,12 +82,10 @@ Find a target-language device with the same job. Do not translate all diminutive
 | Argument order and the steps of an explanation | Local connective phrases and rhythm | Summarize away a difficult section |
 | Joke premise, target, escalation and payoff | Pun wording or a familiar idiom with the same function | Replace the author's opinion or add a new joke |
 | Emotional strength, including obscenity | Placement and grammatical form of a swear | Make the author more polite or more hostile |
-| Real people, places and cultural setting | A brief identifying gloss when needed | Relocate the story or turn German life into American life |
+| Real people, places and cultural setting | Established spelling or transliteration | Relocate the story or turn German life into American life |
 | Links, credits, code, quantities and qualifications | Displayed link text and human-readable labels | Remove attribution or silently alter executable examples |
 
-Default to keeping names such as Oleg. Existing English explainers sometimes use Bill/Billy, and the encryption translation uses Greg. That is a historical adaptation, not blanket permission to rename everyone. If maintaining an existing translated series with established names, keep a consistent character map across prose, diagrams and captions; document the choice. Never rename real friends, authors or collaborators for localization.
-
-Translate directly from the Russian source where possible. An existing English version is a useful reference, not a pivot that overrides the Russian text. Otherwise its omissions and softening will propagate into every other language.
+Older explainers sometimes turn Oleg into Bill or Greg. Keep Oleg. A nickname can change with the speaker when it does in Russian.
 
 ## Humor: preserve the mechanism and the pause
 
@@ -88,15 +93,15 @@ Translate directly from the Russian source where possible. An existing English v
 2. **Keep the setup intact.** Do not give away the ending early or move the explanation ahead of the joke.
 3. **Keep the target and stance.** Sarcasm about the narrator's own purchase is not a claim that the reader is an idiot. A borrowed corporate phrase may be funny precisely because it is painfully formal.
 4. **Try the closest natural rendering first.** If the literal version is funny and intelligible, keep it. Literal grotesque imagery can be deliberate; don't automatically replace every unusual image with a stock English idiom.
-5. **Adapt only the part that fails.** Recreate a pun or reference locally while preserving its point. Prefer a small inline cue over a paragraph explaining why something is funny. Put unresolved alternatives in translator notes outside the article.
+5. **Adapt only the part that fails.** Recreate a pun or reference locally while preserving its point. Keep the punchline short. Never append a cue to help it land.
 6. **Read the preceding and following lines aloud.** The translated punchline must arrive at the same beat. Keep short paragraphs, emphatic caps, strikethroughs, spoiler reveals and meaningful emoji.
 
 Examples of source-specific decisions:
 
 - [The toilet story](https://vas3k.blog/notes/toilets/) depends on repeated bureaucratic escalation and visual reveals. Preserve its stated fictional framing and reconstructed-image caveat; do not present the story as a verified report about an identifiable employer. Keep the image order and pauses.
 - [The Makita article](https://vas3k.blog/notes/makita/) develops a Hogwarts-house comparison around tool brands. In that context, translating the title's “факультет” as “house” can preserve the joke better than “faculty.” Keep the same metaphor throughout.
-- [Flipper Zero](https://vas3k.blog/notes/flipperzero/) includes a device-name rhyme. Retain the real device identifier. If its Russian rhyme cannot survive, a tiny explanation is more faithful than inventing a different identifier.
-- A cultural reference may remain unfamiliar without breaking the story. Explain only what the reader needs to follow the joke or the argument. Do not replace every Russian reference with an American celebrity.
+- [Flipper Zero](https://vas3k.blog/notes/flipperzero/) includes a device-name rhyme. Retain the real device identifier. If the rhyme fails, keep the device name and let the rhyme go.
+- A cultural reference may remain unfamiliar without breaking the story. Do not replace every Russian reference with an American celebrity.
 
 ## Swearing without sanitizing it
 
@@ -153,13 +158,47 @@ These are comparisons of the downloaded versions, not claims about the translato
 
 Older [blockchain](https://vas3k.com/blog/blockchain/) and [machine-learning](https://vas3k.com/blog/machine_learning/) translations show that explanatory characters and everyday analogies can travel. They also contain adaptations and occasionally stiff English. Treat them as reference material, not a universal template for names, phrasing or fidelity.
 
+## Camp and Fleet
+
+Write as one of the people who organized the thing, fucked something up and still misses everyone. Keep “we” for the organizers, “I” for personal admissions and “you” when talking directly to friends who were there. Keep the thank-yous, the credits and the invitation to tell the rest in the comments.
+
+### Three Camps, three ways to land a joke
+
+- [Camp 2024](https://vas3k.blog/world/vas3k_camp_2024/) — Keep the Serbian police story in order. Wait for the “guests”, let them play with the bubbles, then land the drinking punchline. Repeat the same startled cry three times. “БЛЯЯЯ” becomes “FUUUCK”, “JODEEER” or “卧——槽”, then × 2 and × 3. Three clever synonyms would kill the count.
+- [Camp 2025](https://vas3k.blog/world/vas3k_camp_2025/) — Tell the story of renting a country with a straight face. Keep “Я щас не шучу, у нас есть документ👇” next to the proof. Keep the quantum physicist and the engineer puzzling over light bulbs. Keep “Secret Event” in English on the schedule and the joke that it was an open secret. Give the sad goodbye on the bus its own quiet caption.
+- [Camp 2026](https://vas3k.blog/world/vas3k_camp_2026/) — Start the “нишевый” joke in the subtitle. Use the same word for the cover band, the music, falling drunk into the lake, instant coffee and the later complaint about the set list. Keep the long, serious discussion and the tiny “…nah :D” on the same beat. Let the bit about missing Katya be sincere.
+
+### Names and callbacks
+
+Use these names consistently across posts. Keep the original emoji and styling around names.
+
+| Russian | EN | ES | ZH |
+| --- | --- | --- | --- |
+| Вастрик Кэмп | Vastrik Camp | Vastrik Camp | Vastrik 露营节 |
+| Вастрик ✖︎ Крест | Vastrik Cross | Cruz de Vastrik | Vastrik 大叉叉 |
+| Вастрик Почта | Vastrik Post | Correo de Vastrik | Vastrik 邮局 |
+| Вастрик Радио | Vastrik Radio | Radio Vastrik | Vastrik 电台 |
+| Темпл | the Temple | el Templo | 神殿 |
+| нишевый | niche | de nicho | 小众 |
+| Штаб | The Base | La Base | 指挥部 |
+| Распутницы / Шлюшки (2026) | The Sluts | Las Putitas | 小骚货队 |
+| Сельди | the Herrings | los Arenques | 鲱鱼队 |
+| Крабы | the Crabs | los Cangrejos | 螃蟹队 |
+| Камазик / Камазики | Little Kamaz / Little Kamazes | Kamazito / Kamazitos | 小卡玛斯 / 小卡玛斯队 |
+| Pitipiwpiw | Pitipiwpiw | Pitipiwpiw | Pitipiwpiw |
+
+- The wooden ✖︎ built in 2025 is still standing in 2026. Use the same name in the 2026 caption. The Temple is a different structure. Keep the local postcard service distinct from the original post office.
+- Use Petya / Petia / 彼佳 for @skywinder and Renat / Renat / 雷纳特 for @zibzibzib across Camp and Fleet. Keep Misha Korobko’s surname and @MikhailKorobko together. Preserve first names alone wherever the author uses them alone.
+- Keep “The” in “This is The Base”. Never switch to HQ. Keep the Sluts’ actual space-themed names in earlier years. In 2026 use The Sluts throughout, including the heading. Keep the drawn-out “СЕЕЕЕЛЬДЬ” shout and the Pitipiwpiw call and response.
+- [Fleet 2026](https://vas3k.blog/world/vas3k_flot_2026/#SEEEELD) — Keep the crew name inside the punchline. “The Herrings out-slutted the Sluts!” / “¡Este año los Arenques fueron más putas que las propias Putitas!” / “鲱鱼队居然比小骚货队还骚！” Stop there.
+
 ## Applying the voice to each language
 
 ### English
 
 Use natural conversational English: contractions, short verbs, precise technical terms, fragments where intentional. Keep the author's Russian/German/European life rather than moving him into a generic American tech scene. Use a consistent regional spelling convention; don't switch between conspicuously British and American slang at random.
 
-“Fuck,” “shit,” “bullshit,” “fucking,” “fuck-all,” “clusterfuck” and stronger expressions are available. Pick native constructions, not Russian grammar filled with English swear words. Avoid automatic slang padding such as “dude,” “bro,” “epic” or “insane.” Preserve an affectionate nickname if it is readable; explain it once when genuinely necessary.
+“Fuck,” “shit,” “bullshit,” “fucking,” “fuck-all,” “clusterfuck” and stronger expressions are available. Pick native constructions, not Russian grammar filled with English swear words. Avoid automatic slang padding such as “dude,” “bro,” “epic” or “insane.” Keep affectionate nicknames recognizable without explaining them.
 
 ### Spanish
 
@@ -167,15 +206,15 @@ Choose the intended regional variety and keep its address forms and slang consis
 
 Vulgar expressions built around “joder” or “mierda” are legitimate tools, not forbidden words. For example, **“es una puta mierda”** can preserve a strongly dismissive judgment about a thing; it is not a universal equivalent for every Russian swear. Match the emotion, not merely the presence of a dictionary label. [Wiktionary's entry for joder](https://en.wiktionary.org/wiki/joder) documents its different vulgar senses and regional usage.
 
-The one Spanish article inspected is insufficient to establish a complete Spanish house style. Translate against Russian, then assess whether the result sounds like one person talking naturally, rather than a second translation of awkward English.
+Keep the same term through a running joke. In the Camp story, even the third absurd use of “de nicho” needs to sound like the first.
 
 ### Chinese
 
-Choose the intended locale and script explicitly; the code's `zh` language key alone does not settle the editorial audience. Use spoken, readable Chinese rather than a formal explanatory essay with jokes bolted on.
+For the blog’s Chinese edition, use conversational Mandarin in simplified characters. Keep names recognizable across stories. A boat called Soul stays Soul on the radio.
 
 Use native colloquial and obscene resources without sanitization. For example, **他妈的** can function as a swear/intensifier, while **牛逼** can express vulgar admiration in Mainland Mandarin. They do different jobs; neither is a universal mapping for Russian mat. Consult the entries for [他媽的](https://en.wiktionary.org/wiki/他媽的) and [牛屄 / 牛逼](https://en.wiktionary.org/wiki/牛屄), then judge the full sentence and audience. Preserve comic warmth and force rather than stacking literal anatomical curses.
 
-Recreate playful misspellings or diminutives through natural local phrasing, rhythm or wordplay; transliterating Russian silliness character by character usually loses its function. This is proposed guidance: no Chinese parallel article was assessed in this research.
+Recreate playful misspellings or diminutives through natural local phrasing, rhythm or wordplay; transliterating Russian silliness character by character usually loses its function.
 
 ### Hindi
 
@@ -193,12 +232,13 @@ This section complements `AGENTS.md`; it does not authorize publishing or databa
 
 - Translate the full supplied source: title, subtitle, body, captions, image labels, alt text, spoilers, footnotes, updates, credits and relevant social-preview text. Identify text embedded in images as separate work. Do not fabricate a translation of an unread screenshot.
 - Work from original Markdown/HTML when available. RSS snippets and scraped plain text are research aids: they lose layout, links and reveal timing. A standalone `?` in extracted text can be a spoiler button, not author punctuation.
+- Keep small quotes as `% ` in blog markup, including Fleet radio exchanges. When adapting a Club repost, convert Club `> ` quotes to blog `% ` once, before translation.
 - Preserve custom blocks `[[[...]]]`, `{{{...}}}`, `[? ... ?]`, citation syntax, classes, explicit IDs and embed URLs. Translate human-facing text inside them, not their delimiters or machine-readable attributes.
 - Preserve code, commands, API names, equations, amounts, units, filenames and example relationships. Translate comments or diagram labels where useful without breaking runnable code or consistency.
 - Heading text can change generated anchors. Verify internal links and translated diagram references; do not blindly carry over a Russian anchor that the translated heading no longer generates.
 - Keep block order and inline-comment/reaction identities when editing an existing article. Do not merge/split custom blocks merely to make the translation look tidy.
 - For a new translated Post, keep the intended shared slug and type and set the target language. The UI catalogs in `locale/` translate the interface; they do not contain article translations. Preserve the Russian record and edition-specific comments/counters.
-- Prefer a verified translated destination for a link when it exists. Otherwise keep the original destination; do not invent an English URL or remove the link because its target is Russian.
+- Link past years and Club reposts to the verified same-language blog article and matching section. Preserve explicit Russian references, Club profiles, events, comments and discussions. Keep the source URL if no verified equivalent exists.
 
 ## Translation workflow and acceptance check
 
@@ -222,7 +262,7 @@ A translation is ready when:
 
 For future translation tasks, the reusable brief is:
 
-> Translate this Russian Vastrik post into [language and locale], using `TRANSLATIONS.md`. Stay close to the source in meaning, structure, facts, emotion and humor. Sound like the author explaining the subject to a friend in a bar. Preserve self-mockery, personal details, technical clarity, short spoken rhythms and uncensored profanity. Adapt idioms and wordplay only as much as natural target-language speech requires. Do not summarize, sanitize, invent jokes, upgrade facts or add swearing indiscriminately. Preserve markup, code, links, captions and callbacks. Put unresolved translation choices outside the article.
+> Translate this Russian Vastrik post into [language and locale], using `TRANSLATIONS.md`. Work directly from Russian. Keep names consistent. Never add hints or explain references. Stay close to the source in meaning, structure, facts, emotion and humor. Sound like the author explaining the subject to a friend in a bar. Preserve self-mockery, personal details, technical clarity, short spoken rhythms and uncensored profanity. Adapt idioms and wordplay only as much as natural target-language speech requires. Do not summarize, sanitize, invent jokes, upgrade facts or add swearing indiscriminately. Preserve markup, code, links, captions and callbacks. Put unresolved translation choices outside the article.
 
 ## RSS corpus: what each article contributes
 
